@@ -1,0 +1,128 @@
+h1{
+    text-align: center;
+    letter-spacing: 5px;
+    margin-top: 70px;
+}
+
+h2{
+    text-align: center;
+    font-family:'Times New Roman', Times, serif;
+    letter-spacing: 4px;
+}
+
+/* .sec1{
+    width: 600px;
+}
+
+.sec1 .span1{
+    text-align: center;
+} */
+
+
+.nav1{
+    display: inline-block;
+    border: 1px solid;
+    padding:3px 20px;
+    margin-top: 10px;
+    margin-left: 35%;
+}
+
+.nav1 a{
+    text-decoration: none;
+    padding: 10px 20px;
+    color: black;
+    display: inline-block;
+    border-right: none;
+
+}
+
+.nav1 a:hover{
+    background-color:darkgrey;
+}
+
+.sec1{
+    width: 42%;
+    height: 700px;
+    background-image: url(https://st.depositphotos.com/1000152/1909/i/950/depositphotos_19091863-stock-photo-forest.jpg);
+    /* margin-left: 2%; */
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.sec1 .img2{
+    width: 120%;
+    height: 350px;
+    background-image: url(https://fixthephoto.com/blog/UserFiles/Image/333/5/3/free-photoshop-action-for-forest-photography.jpg);
+    margin-left: 110%;
+    background-repeat:no-repeat ;
+    background-size: cover;
+    /* position: relative; */
+}
+
+.sec1 .img3{
+    width: 120%;
+    height: 300px;
+    background-image: url(https://i.ytimg.com/vi/5HWHJL2Hij8/maxresdefault.jpg);
+    margin-left: 110%;
+    margin-top: 10px;
+    background-size: cover;
+    background-repeat: no-repeat;
+   
+}
+
+.sec1 .img4{
+    width:100%;
+    height:30%;
+    background-image:url(https://i.ytimg.com/vi/2e8y4VLAz0Y/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGFwgZSgzMA8=&rs=AOn4CLDta5PCPsPVkmER08Q_krnI0JAW2A);
+    margin-top: 80px;
+    background-size: cover;
+}
+
+.sec1 .img5{
+     width: 120%;
+    height: 500px;
+    background-image: url(https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi_8RrCWOpUT5OB6MiHfk554OZtijgzebcmIaLZYPswQ9_1y7FHnvF12WEUiZrD7YLpnEFbu1QvPNoadJB1xjpuyd2Ipba74DrwB2FGGhL1JCciGrfErKzconvN8dB-ESu7DSTVEAeeXCfHWJXKP4JcFzGlyazm8XYj662FuOqNRNIbmF3KwPV8dYWwzII/s1551/DSC_7470.JPG);
+    margin-left: 110%;
+    margin-top: -45%;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.sec1 .img6{
+    width:100%;
+    height:40%;
+    background-image:url(https://wallpapercave.com/wp/wp9277429.jpg);
+    margin-top: -32%;
+    background-size: cover;
+}
+
+.sec1 .img7{
+    width:100%;
+    height:60%;
+    background-image:url(https://wallup.net/wp-content/uploads/2016/01/202046-animals-nature-birds-flowers-depth_of_field-pink_flowers.jpg);
+    margin-top: 10px;
+    background-size: cover;
+}
+
+.sec1 .img8{
+    width:120%;
+    height:70%;
+    background-image:url(http://www.nwf.org/-/media/NEW-WEBSITE/Shared-Folder/Magazines/Articles-Press-Releases/Balitmore-orioles-Richard-Day-570x375.ashx);
+    margin-top: -75%;
+    margin-left: 110%;
+    background-size: cover;
+
+}
+
+.sec2{
+    background-color: black;
+    height: 60px;
+    margin-top: 65%;
+
+}
+
+.sec2 h1{
+    text-align:center;
+    color: white;
+    margin-top: 2%;
+}
